@@ -3,15 +3,17 @@ heritage_corpus
 
 一、目录结构
 heritage_corpus
+├── .gitignore                # Git 忽略配置
 ├── check_json.py             # JSON 与图片校验脚本
 ├── README.txt                # 本说明文档
+├── 语料库收集与标注说明.txt   # 收集与标注规范
 └── artifacts
     ├── relics_all.json       # 文物总数据（12 条）
     ├── images                # 文物图像
     └── relics_single         # 单件文物 JSON（每件一个）
 
 二、图片命名规范
-1. 单张图片：时代-文物名称.扩展名
+1. 单张图片：朝代-文物名称.扩展名
    例：商-后母戊鼎.png
 2. 同一件文物有多角度、多张图片时，加 _1、_2、_3：
    商-后母戊鼎_1.png
@@ -36,7 +38,7 @@ heritage_corpus
 
 四、工作流程
 1. 从博物馆官方渠道收集图片与信息
-2. 按“时代-名称”规范命名图片
+2. 按“朝代-名称”规范命名图片
 3. 编写单件 JSON，并同步 relics_all.json
 4. 运行校验：
    python check_json.py
@@ -51,4 +53,3 @@ heritage_corpus
 
 六、备注
 所有文物资料均来自公开权威来源，仅供学术研究使用；正式扩充前，收集与标注规范先提交导师审核，确认后统一执行。
-
